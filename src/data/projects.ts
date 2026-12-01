@@ -27,7 +27,8 @@ export const projects: Project[] = [
     title: 'Events Manager',
     description: 'Academic mobile application for campus events and enrollment.',
     longDescription:
-      'The Flutter client includes schedules and management screens. The NestJS API exposes operations for events, campuses, rooms, and enrollment creation and cancellation.',
+      'A collaborative academic project. I contributed to the NestJS backend. The Flutter client includes schedules and management screens, and the API supports events, campuses, rooms, and enrollment creation and cancellation.',
+    repoUrl: 'https://github.com/PaulaBuiles/events-manager',
     technologies: ['NestJS', 'Flutter', 'Dart', 'TypeScript', 'REST API'],
     gallery: [],
   },
